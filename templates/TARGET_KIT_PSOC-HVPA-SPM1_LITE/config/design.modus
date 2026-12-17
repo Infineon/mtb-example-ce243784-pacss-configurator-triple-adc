@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration app="BACKEND" formatVersion="15" lastSavedWith="Configurator Backend" lastSavedWithVersion="3.90.0" toolsPackage="ModusToolbox 3.9.0" xmlns="http://cypress.com/xsd/cydesignfile_v7">
+    <Devices>
+        <Device mpn="CY8C4147LDE-HV734">
+            <BlockConfig>
+                <Block location="ioss[0].port[0].pin[2]">
+                    <Aliases>
+                        <Alias value="CYBSP_S2G1_PWM"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[0].pin[3]">
+                    <Aliases>
+                        <Alias value="CYBSP_S2G2_PWM"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[0].pin[4]">
+                    <Aliases>
+                        <Alias value="CYBSP_S2G2_SPI_CS"/>
+                        <Alias value="CYBSP_MIKROBUS_SPI_CS"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[0].pin[5]">
+                    <Aliases>
+                        <Alias value="CYBSP_LED6"/>
+                        <Alias value="CYBSP_USER_LED6"/>
+                        <Alias value="CYBSP_SPI_CS"/>
+                        <Alias value="CYBSP_S2G1_SPI_CS"/>
+                        <Alias value="CYBSP_D10"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[2].pin[0]">
+                    <Aliases>
+                        <Alias value="CYBSP_MIKROBUS_AN"/>
+                        <Alias value="CYBSP_S2G1_AN1"/>
+                        <Alias value="CYBSP_S2G2_AN1"/>
+                        <Alias value="CYBSP_D2"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[2].pin[1]">
+                    <Aliases>
+                        <Alias value="CYBSP_S2G1_AN2"/>
+                        <Alias value="CYBSP_S2G2_AN2"/>
+                        <Alias value="CYBSP_D3"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[2].pin[3]">
+                    <Aliases>
+                        <Alias value="CYBSP_MIKROBUS_INT"/>
+                        <Alias value="CYBSP_S2G1_INT"/>
+                        <Alias value="CYBSP_S2G2_INT"/>
+                        <Alias value="CYBSP_D5"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[2].pin[4]">
+                    <Aliases>
+                        <Alias value="CYBSP_S2G1_GPIO"/>
+                        <Alias value="CYBSP_S2G2_GPIO"/>
+                        <Alias value="CYBSP_D6"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[2].pin[5]">
+                    <Aliases>
+                        <Alias value="CYBSP_D7"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[2].pin[6]">
+                    <Aliases>
+                        <Alias value="CYBSP_LED7"/>
+                        <Alias value="CYBSP_USER_LED7"/>
+                        <Alias value="CYBSP_D8"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[2].pin[7]">
+                    <Aliases>
+                        <Alias value="CYBSP_D9"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[3].pin[0]">
+                    <Aliases>
+                        <Alias value="CYBSP_CAN_TX"/>
+                        <Alias value="CYBSP_UART_TX"/>
+                        <Alias value="CYBSP_SPI_CLK"/>
+                        <Alias value="CYBSP_D13"/>
+                        <Alias value="CYBSP_D1"/>
+                        <Alias value="CYBSP_MIKROBUS_UART_TX"/>
+                        <Alias value="CYBSP_MIKROBUS_SPI_CLK"/>
+                        <Alias value="CYBSP_S2G1_UART_TX"/>
+                        <Alias value="CYBSP_S2G1_SPI_CLK"/>
+                        <Alias value="CYBSP_S2G2_SPI_CLK"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[3].pin[1]">
+                    <Aliases>
+                        <Alias value="CYBSP_CAN_RX"/>
+                        <Alias value="CYBSP_UART_RX"/>
+                        <Alias value="CYBSP_SPI_MOSI"/>
+                        <Alias value="CYBSP_I2C_SDA"/>
+                        <Alias value="CYBSP_D11"/>
+                        <Alias value="CYBSP_D0"/>
+                        <Alias value="CYBSP_MIKROBUS_UART_RX"/>
+                        <Alias value="CYBSP_MIKROBUS_SPI_MOSI"/>
+                        <Alias value="CYBSP_MIKROBUS_I2C_SDA"/>
+                        <Alias value="CYBSP_S2G1_UART_RX"/>
+                        <Alias value="CYBSP_S2G1_SPI_MOSI"/>
+                        <Alias value="CYBSP_S2G2_SPI_MOSI"/>
+                        <Alias value="CYBSP_S2G1_I2C_SDA"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].port[3].pin[2]">
+                    <Aliases>
+                        <Alias value="CYBSP_I2C_SCL"/>
+                        <Alias value="CYBSP_USER_BTN"/>
+                        <Alias value="CYBSP_SPI_MISO"/>
+                        <Alias value="CYBSP_I2C_SCL"/>
+                        <Alias value="CYBSP_D12"/>
+                        <Alias value="CYBSP_MIKROBUS_SPI_MISO"/>
+                        <Alias value="CYBSP_MIKROBUS_I2C_SCL"/>
+                        <Alias value="CYBSP_S2G1_SPI_MISO"/>
+                        <Alias value="CYBSP_S2G2_SPI_MISO"/>
+                        <Alias value="CYBSP_S2G1_I2C_SCL"/>
+                    </Aliases>
+                </Block>
+                <Personality template="m0s8dap" version="1.0" instance="Hbt55WIeuR4">
+                    <Block location="cpuss[0].dap[0]" locked="true"/>
+                    <Parameters>
+                        <Param id="dbgMode" value="SWD"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8pin" version="2.0" instance="Apk5onjZChw">
+                    <Block location="ioss[0].port[0].pin[0]" locked="true">
+                        <Aliases>
+                            <Alias value="CYBSP_DEBUG_UART_RX"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="DriveModes" value="CY_GPIO_DM_HIGHZ"/>
+                        <Param id="inFlash" value="true"/>
+                        <Param id="initialState" value="1"/>
+                        <Param id="isrTrigger" value="CY_GPIO_INTR_DISABLE"/>
+                        <Param id="portLevelConfig" value="false"/>
+                        <Param id="slewRate" value="CY_GPIO_SLEW_FAST"/>
+                        <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8pin" version="2.0" instance="59BAaMaJ7hE">
+                    <Block location="ioss[0].port[0].pin[1]" locked="true">
+                        <Aliases>
+                            <Alias value="CYBSP_DEBUG_UART_TX"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="DriveModes" value="CY_GPIO_DM_STRONG_IN_OFF"/>
+                        <Param id="inFlash" value="true"/>
+                        <Param id="initialState" value="1"/>
+                        <Param id="isrTrigger" value="CY_GPIO_INTR_DISABLE"/>
+                        <Param id="portLevelConfig" value="false"/>
+                        <Param id="slewRate" value="CY_GPIO_SLEW_FAST"/>
+                        <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8pin" version="2.0" instance="SWwQv_p9m3w">
+                    <Block location="ioss[0].port[0].pin[6]" locked="true">
+                        <Aliases>
+                            <Alias value="CYBSP_SWDIO"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="DriveModes" value="CY_GPIO_DM_STRONG"/>
+                        <Param id="inFlash" value="true"/>
+                        <Param id="initialState" value="1"/>
+                        <Param id="isrTrigger" value="CY_GPIO_INTR_DISABLE"/>
+                        <Param id="portLevelConfig" value="false"/>
+                        <Param id="slewRate" value="CY_GPIO_SLEW_FAST"/>
+                        <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8pin" version="2.0" instance="IhbXozl5994">
+                    <Block location="ioss[0].port[0].pin[7]" locked="true">
+                        <Aliases>
+                            <Alias value="CYBSP_SWDCK"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="DriveModes" value="CY_GPIO_DM_STRONG"/>
+                        <Param id="inFlash" value="true"/>
+                        <Param id="initialState" value="1"/>
+                        <Param id="isrTrigger" value="CY_GPIO_INTR_DISABLE"/>
+                        <Param id="portLevelConfig" value="false"/>
+                        <Param id="slewRate" value="CY_GPIO_SLEW_FAST"/>
+                        <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8pin" version="2.0" instance="Buyp-IeJXCQ">
+                    <Block location="ioss[0].port[1].pin[0]" locked="true">
+                        <Aliases>
+                            <Alias value="CYBSP_VTEMP_SUP"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="DriveModes" value="CY_GPIO_DM_OD_DRIVESHIGH_IN_OFF"/>
+                        <Param id="inFlash" value="true"/>
+                        <Param id="initialState" value="1"/>
+                        <Param id="isrTrigger" value="CY_GPIO_INTR_DISABLE"/>
+                        <Param id="portLevelConfig" value="false"/>
+                        <Param id="slewRate" value="CY_GPIO_SLEW_FAST"/>
+                        <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8pin" version="2.0" instance="zCUwDfSEWFw">
+                    <Block location="ioss[0].port[1].pin[1]" locked="true">
+                        <Aliases>
+                            <Alias value="CYBSP_VTEMP_RET"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="DriveModes" value="CY_GPIO_DM_OD_DRIVESLOW_IN_OFF"/>
+                        <Param id="inFlash" value="true"/>
+                        <Param id="initialState" value="0"/>
+                        <Param id="isrTrigger" value="CY_GPIO_INTR_DISABLE"/>
+                        <Param id="portLevelConfig" value="false"/>
+                        <Param id="slewRate" value="CY_GPIO_SLEW_FAST"/>
+                        <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8pin" version="2.0" instance="EcOzhBS-_jA">
+                    <Block location="ioss[0].port[1].pin[2]" locked="true">
+                        <Aliases>
+                            <Alias value="CYBSP_VTEMP"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="DriveModes" value="CY_GPIO_DM_ANALOG"/>
+                        <Param id="inFlash" value="true"/>
+                        <Param id="initialState" value="1"/>
+                        <Param id="isrTrigger" value="CY_GPIO_INTR_DISABLE"/>
+                        <Param id="portLevelConfig" value="false"/>
+                        <Param id="slewRate" value="CY_GPIO_SLEW_FAST"/>
+                        <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8pin" version="2.0" instance="J3AFmuR-xz0">
+                    <Block location="ioss[0].port[2].pin[2]" locked="true">
+                        <Aliases>
+                            <Alias value="VSENSE"/>
+                            <Alias value="CYBSP_D4"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="DriveModes" value="CY_GPIO_DM_ANALOG"/>
+                        <Param id="inFlash" value="true"/>
+                        <Param id="initialState" value="1"/>
+                        <Param id="isrTrigger" value="CY_GPIO_INTR_DISABLE"/>
+                        <Param id="portLevelConfig" value="false"/>
+                        <Param id="slewRate" value="CY_GPIO_SLEW_FAST"/>
+                        <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8peripheralclock" version="1.0" instance="OPL73WVu7w8">
+                    <Block location="peri[0].div_16[0]" locked="true"/>
+                    <Parameters>
+                        <Param id="calc" value="man"/>
+                        <Param id="desFreq" value="24000000.000000"/>
+                        <Param id="fracDivider" value="0"/>
+                        <Param id="intDivider" value="8"/>
+                        <Param id="startOnReset" value="true"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8peripheralclock" version="1.0" instance="fC59u6fYyl8">
+                    <Block location="peri[0].div_16[1]" locked="true"/>
+                    <Parameters>
+                        <Param id="calc" value="man"/>
+                        <Param id="desFreq" value="24000000.000000"/>
+                        <Param id="fracDivider" value="0"/>
+                        <Param id="intDivider" value="1"/>
+                        <Param id="startOnReset" value="true"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8peripheralclock" version="1.0" instance="nNURSEgabpY">
+                    <Block location="peri[0].div_16[2]" locked="true"/>
+                    <Parameters>
+                        <Param id="calc" value="man"/>
+                        <Param id="desFreq" value="24000000.000000"/>
+                        <Param id="fracDivider" value="0"/>
+                        <Param id="intDivider" value="26"/>
+                        <Param id="startOnReset" value="true"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8uart" version="1.0" instance="mtP-mn0RsK4">
+                    <Block location="scb[0]" locked="true">
+                        <Aliases>
+                            <Alias value="CYBSP_UART"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="ApiMode" value="HIGH_LEVEL"/>
+                        <Param id="BaudRate" value="115200"/>
+                        <Param id="BitsOrder" value="CY_SCB_UART_LSB_FIRST"/>
+                        <Param id="BreakSignalBits" value="11"/>
+                        <Param id="ComMode" value="CY_SCB_UART_STANDARD"/>
+                        <Param id="CtsPolarity" value="CY_SCB_UART_ACTIVE_LOW"/>
+                        <Param id="DataWidth" value="8"/>
+                        <Param id="DropOnFrameErr" value="false"/>
+                        <Param id="DropOnParityErr" value="false"/>
+                        <Param id="EnableInputFilter" value="false"/>
+                        <Param id="EnableLinMode" value="false"/>
+                        <Param id="FlowControl" value="false"/>
+                        <Param id="IntrRxBreakDetected" value="false"/>
+                        <Param id="IntrRxFrameErr" value="false"/>
+                        <Param id="IntrRxFull" value="false"/>
+                        <Param id="IntrRxNotEmpty" value="false"/>
+                        <Param id="IntrRxOverflow" value="false"/>
+                        <Param id="IntrRxParityErr" value="false"/>
+                        <Param id="IntrRxTrigger" value="false"/>
+                        <Param id="IntrRxUnderflow" value="false"/>
+                        <Param id="IntrTxEmpty" value="false"/>
+                        <Param id="IntrTxNotFull" value="false"/>
+                        <Param id="IntrTxOverflow" value="false"/>
+                        <Param id="IntrTxTrigger" value="false"/>
+                        <Param id="IntrTxUartDone" value="false"/>
+                        <Param id="IntrTxUartLostArb" value="false"/>
+                        <Param id="IntrTxUartNack" value="false"/>
+                        <Param id="IntrTxUnderflow" value="false"/>
+                        <Param id="IrdaLowPower" value="false"/>
+                        <Param id="IrdaPolarity" value="NON_INVERTING"/>
+                        <Param id="MpRxAcceptAddress" value="false"/>
+                        <Param id="MpRxAddress" value="0"/>
+                        <Param id="MpRxAddressMask" value="255"/>
+                        <Param id="MultiProc" value="false"/>
+                        <Param id="Oversample" value="8"/>
+                        <Param id="ParityType" value="CY_SCB_UART_PARITY_NONE"/>
+                        <Param id="RtsPolarity" value="CY_SCB_UART_ACTIVE_LOW"/>
+                        <Param id="RtsTriggerLevel" value="7"/>
+                        <Param id="RxTriggerLevel" value="7"/>
+                        <Param id="SmCardRetryOnNack" value="false"/>
+                        <Param id="StopBits" value="CY_SCB_UART_STOP_BITS_1"/>
+                        <Param id="TxTriggerLevel" value="0"/>
+                        <Param id="inFlash" value="true"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8sysclocks" version="2.0" instance="slhkScUYmkw">
+                    <Block location="srss[0].clock[0]" locked="true"/>
+                </Personality>
+                <Personality template="m0s8hfclk" version="3.0" instance="eq3GdC9g1_c">
+                    <Block location="srss[0].clock[0].hfclk[0]" locked="true"/>
+                    <Parameters>
+                        <Param id="divider" value="1"/>
+                        <Param id="sourceClock" value="IMO"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8imo" version="1.0" instance="nfes3v9MMEo">
+                    <Block location="srss[0].clock[0].imo[0]" locked="true"/>
+                    <Parameters>
+                        <Param id="frequency" value="24000000"/>
+                        <Param id="trim" value="2"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8lfclk" version="1.0" instance="sG8qjnmy9Zk">
+                    <Block location="srss[0].clock[0].lfclk[0]" locked="true"/>
+                    <Parameters>
+                        <Param id="sourceClock" value="PILO"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8pilo" version="1.0" instance="IT4IHusThYM">
+                    <Block location="srss[0].clock[0].pilo[0]" locked="true"/>
+                </Personality>
+                <Personality template="m0s8pumpclk" version="2.0" instance="iU-MpNjkFL8">
+                    <Block location="srss[0].clock[0].pumpclk[0]" locked="true"/>
+                    <Parameters>
+                        <Param id="sourceClock" value="IMO"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8sysclk" version="1.0" instance="tUPXl6Ouz4Y">
+                    <Block location="srss[0].clock[0].sysclk[0]" locked="true"/>
+                    <Parameters>
+                        <Param id="divider" value="1"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8pwm" version="1.0" instance="Kz43PmUvN9w">
+                    <Block location="tcpwm[0].cnt[0]" locked="true">
+                        <Aliases>
+                            <Alias value="TEMP_MEAS_TRIG"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="ClockPrescaler" value="CY_TCPWM_PWM_PRESCALER_DIVBY_64"/>
+                        <Param id="Compare0" value="25000"/>
+                        <Param id="Compare1" value="16384"/>
+                        <Param id="CountInput" value="CY_TCPWM_INPUT_DISABLED"/>
+                        <Param id="DeadClocks" value="0"/>
+                        <Param id="EnableCompareSwap" value="false"/>
+                        <Param id="EnablePeriodSwap" value="false"/>
+                        <Param id="InterruptSource" value="CY_TCPWM_INT_NONE"/>
+                        <Param id="InvertPwm" value="false"/>
+                        <Param id="InvertPwm_n" value="false"/>
+                        <Param id="KillInput" value="CY_TCPWM_INPUT_DISABLED"/>
+                        <Param id="KillMode" value="CY_TCPWM_PWM_STOP_ON_KILL"/>
+                        <Param id="Period0" value="25000"/>
+                        <Param id="Period1" value="32768"/>
+                        <Param id="PwmAlignment" value="CY_TCPWM_PWM_LEFT_ALIGN"/>
+                        <Param id="PwmMode" value="CY_TCPWM_PWM_MODE_PWM"/>
+                        <Param id="ReloadInput" value="CY_TCPWM_INPUT_DISABLED"/>
+                        <Param id="RunMode" value="CY_TCPWM_PWM_CONTINUOUS"/>
+                        <Param id="StartInput" value="CY_TCPWM_INPUT_DISABLED"/>
+                        <Param id="SwapInput" value="CY_TCPWM_INPUT_DISABLED"/>
+                        <Param id="inFlash" value="true"/>
+                        <Param id="tr_compare_match[0]" note="Because of the constraint of PACSS Configurator, it's not able to connect the cc_match output to DCHAN2 tr_start.&#10;Instead of this, the trigger connection is configured using Cy_TrigMux_Connect() in main.c"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="m0s8pacss-cfg" version="1.0" instance="-bMdPx_snzM">
+                    <Block location="vres[0].pacss_cfg[0]" locked="true"/>
+                    <Parameters>
+                        <Param id="dchanSignalCount" value="0"/>
+                        <Param id="ocdSignalCount" value="0"/>
+                        <Param id="pacssAgc#pacssAgc" value="AUTOPLACEDpacss[0].agc[0]"/>
+                        <Param id="pacssAref#pacssAref" value="AUTOPLACEDpacss[0].aref[0]"/>
+                        <Param id="pacssCurrentIn#pacssCurrentIn" value="AUTOPLACEDpacss[0].current_in[0]"/>
+                        <Param id="pacssDchan0#pacssDchan0" value="AUTOPLACEDpacss[0].dchan[0]"/>
+                        <Param id="pacssDchan1#pacssDchan1" value="AUTOPLACEDpacss[0].dchan[1]"/>
+                        <Param id="pacssDchan2#pacssDchan2" value="AUTOPLACEDpacss[0].dchan[2]"/>
+                        <Param id="pacssDchan3#pacssDchan3" value="AUTOPLACEDpacss[0].dchan[3]"/>
+                        <Param id="pacssDsm0#pacssDsm0" value="AUTOPLACEDpacss[0].dsm[0]"/>
+                        <Param id="pacssDsm1#pacssDsm1" value="AUTOPLACEDpacss[0].dsm[1]"/>
+                        <Param id="pacssGndref#pacssGndref" value="AUTOPLACEDpacss[0].gndref[0]"/>
+                        <Param id="pacssHpbgr#pacssHpbgr" value="AUTOPLACEDpacss[0].hpbgr[0]"/>
+                        <Param id="pacssMain#pacssMain" value="AUTOPLACEDpacss[0]"/>
+                        <Param id="pacssMuxPad0#pacssMuxPad0" value="AUTOPLACEDpacss[0].mux_pad[0]"/>
+                        <Param id="pacssMuxPad1#pacssMuxPad1" value="AUTOPLACEDpacss[0].mux_pad[1]"/>
+                        <Param id="pacssMuxPad2#pacssMuxPad2" value="AUTOPLACEDpacss[0].mux_pad[2]"/>
+                        <Param id="pacssMuxPad3#pacssMuxPad3" value="AUTOPLACEDpacss[0].mux_pad[3]"/>
+                        <Param id="pacssMuxPad4#pacssMuxPad4" value="AUTOPLACEDpacss[0].mux_pad[4]"/>
+                        <Param id="pacssMuxPad5#pacssMuxPad5" value="AUTOPLACEDpacss[0].mux_pad[5]"/>
+                        <Param id="pacssMuxPad6#pacssMuxPad6" value="AUTOPLACEDpacss[0].mux_pad[6]"/>
+                        <Param id="pacssMuxPad7#pacssMuxPad7" value="AUTOPLACEDpacss[0].mux_pad[7]"/>
+                        <Param id="pacssOcd0#pacssOcd0" value="AUTOPLACEDpacss[0].ocd[0]"/>
+                        <Param id="pacssOcd1#pacssOcd1" value="AUTOPLACEDpacss[0].ocd[1]"/>
+                        <Param id="pacssPwr#pacssPwr" value="AUTOPLACEDpacss[0].pwr[0]"/>
+                        <Param id="pacssTempsensor#pacssTempsensor" value="AUTOPLACEDpacss[0].tempsensor[0]"/>
+                        <Param id="pacssVoltageIn#pacssVoltageIn" value="AUTOPLACEDpacss[0].voltage_in[0]"/>
+                        <Param id="padCount" value="3"/>
+                        <Param id="reserved" value="true"/>
+                    </Parameters>
+                    <Personality template="pacssMuxPad0" instance="-hkMe5YUkmQ">
+                        <Block location="pacss[0].mux_pad[0]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssMuxPad1" instance="q-aRyZLMnYU">
+                        <Block location="pacss[0].mux_pad[1]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssMuxPad2" instance="rt9LMlk_OPI">
+                        <Block location="pacss[0].mux_pad[2]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssMuxPad3" instance="qzF0nTaRXW0">
+                        <Block location="pacss[0].mux_pad[3]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssMuxPad4" instance="JgKwTAy9GUg">
+                        <Block location="pacss[0].mux_pad[4]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssMuxPad5" instance="1l41ZZmHr-M">
+                        <Block location="pacss[0].mux_pad[5]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssMuxPad6" instance="G70rIFK_CMY">
+                        <Block location="pacss[0].mux_pad[6]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssMuxPad7" instance="dMXqqr41bI0">
+                        <Block location="pacss[0].mux_pad[7]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssMain" instance="mzXU7T-AjPA">
+                        <Block location="pacss[0]" locked="false">
+                            <Aliases>
+                                <Alias value="PACSS"/>
+                            </Aliases>
+                        </Block>
+                    </Personality>
+                    <Personality template="pacssDchan0" instance="lg5OSUdR_1w">
+                        <Block location="pacss[0].dchan[0]" locked="false">
+                            <Aliases>
+                                <Alias value="DCHAN0"/>
+                            </Aliases>
+                        </Block>
+                    </Personality>
+                    <Personality template="pacssDchan1" instance="9U9HSRch1J0">
+                        <Block location="pacss[0].dchan[1]" locked="false">
+                            <Aliases>
+                                <Alias value="DCHAN1"/>
+                            </Aliases>
+                        </Block>
+                    </Personality>
+                    <Personality template="pacssDchan2" instance="hi4hpvVLzxc">
+                        <Block location="pacss[0].dchan[2]" locked="false">
+                            <Aliases>
+                                <Alias value="DCHAN2"/>
+                            </Aliases>
+                        </Block>
+                    </Personality>
+                    <Personality template="pacssDchan3" instance="0I0zRlNOnRM">
+                        <Block location="pacss[0].dchan[3]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssDsm0" instance="Y3vz41vRNQs">
+                        <Block location="pacss[0].dsm[0]" locked="false">
+                            <Aliases>
+                                <Alias value="ACHAN0"/>
+                            </Aliases>
+                        </Block>
+                    </Personality>
+                    <Personality template="pacssDsm1" instance="me4YUN1Xw2Y">
+                        <Block location="pacss[0].dsm[1]" locked="false">
+                            <Aliases>
+                                <Alias value="ACHAN1"/>
+                            </Aliases>
+                        </Block>
+                    </Personality>
+                    <Personality template="pacssAgc" instance="dunxEHJbBVE">
+                        <Block location="pacss[0].agc[0]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssAref" instance="rcqNc__Ebsc">
+                        <Block location="pacss[0].aref[0]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssGndref" instance="BddqPfrueRw">
+                        <Block location="pacss[0].gndref[0]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssHpbgr" instance="hGy03Wfkc3k">
+                        <Block location="pacss[0].hpbgr[0]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssOcd0" instance="H0Vhb59qcNU">
+                        <Block location="pacss[0].ocd[0]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssOcd1" instance="dk2XHFxmAeE">
+                        <Block location="pacss[0].ocd[1]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssPwr" instance="Vvjb9gMRmig">
+                        <Block location="pacss[0].pwr[0]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssTempsensor" instance="9J88sxdAjtE">
+                        <Block location="pacss[0].tempsensor[0]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssCurrentIn" instance="gq-hf6B0iYo">
+                        <Block location="pacss[0].current_in[0]" locked="false"/>
+                    </Personality>
+                    <Personality template="pacssVoltageIn" instance="JKaWdRP-xqw">
+                        <Block location="pacss[0].voltage_in[0]" locked="false"/>
+                    </Personality>
+                </Personality>
+            </BlockConfig>
+            <Netlist>
+                <Net>
+                    <Port name="cpuss[0].dap[0].swd_clk[0]"/>
+                    <Port name="ioss[0].port[0].pin[7].digital_in[0]"/>
+                </Net>
+                <Net>
+                    <Port name="cpuss[0].dap[0].swd_data[0]"/>
+                    <Port name="ioss[0].port[0].pin[6].digital_inout[0]"/>
+                </Net>
+                <Net>
+                    <Port name="ioss[0].port[0].pin[0].digital_inout[0]"/>
+                    <Port name="scb[0].uart_rx[0]"/>
+                </Net>
+                <Net>
+                    <Port name="ioss[0].port[0].pin[1].digital_inout[0]"/>
+                    <Port name="scb[0].uart_tx[0]"/>
+                </Net>
+                <Net>
+                    <Port name="ioss[0].port[2].pin[2].analog[0]"/>
+                    <Port name="pacss[0].mux_pad[2].pad[0]"/>
+                </Net>
+                <Net>
+                    <Port name="pacss[0].clock_dsm[0]"/>
+                    <Port name="peri[0].div_16[0].clk[0]"/>
+                </Net>
+                <Net>
+                    <Port name="peri[0].div_16[1].clk[0]"/>
+                    <Port name="tcpwm[0].cnt[0].clock[0]"/>
+                </Net>
+                <Net>
+                    <Port name="peri[0].div_16[2].clk[0]"/>
+                    <Port name="scb[0].clock[0]"/>
+                </Net>
+            </Netlist>
+        </Device>
+    </Devices>
+</Configuration>
